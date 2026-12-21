@@ -13,8 +13,8 @@
   },
   "devDependencies": {
     "@types/autocannon": "^7.12.6",
-    "@types/node": "^24.19.2",
-    "tsx": "^4.23.15",
+    "@types/node": "^24.19.5",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3",
     "vitest": "^5.0.5"
   }
